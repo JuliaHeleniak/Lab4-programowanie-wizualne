@@ -23,5 +23,27 @@ namespace Lab4
                 imageDisplay.Image = new Bitmap(openFileDialog.FileName);
             }
         }
+        private void onlyGreen()
+        {
+            if (imageDisplay.Image != null)
+            {
+                Bitmap bmp = new Bitmap(imageDisplay.Image);
+                for (int y = 0; y < bmp.Height; y++)
+                {
+                    for (int x = 0; x < bmp.Width; x++)
+                    {
+                        Color pixel = bmp.GetPixel(x, y);
+
+                        if (!(pixel.G > pixel.R && pixel.G > pixel.B))
+                        {
+                            bmp.SetPixel(x, y, Color.Black);
+                        }
+                    }
+                }
+                imageDisplay.Image = bmp;
+            }
+        }
+        private void button1_Click(object sender, EventArgs e) => onlyGreen();
+       
     }
 }
