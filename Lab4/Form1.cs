@@ -6,6 +6,7 @@ namespace Lab4
         public MainWindow()
         {
             InitializeComponent();
+            imageDisplay = pictureBox1;
         }
 
         private void pictureBox1_Click(object sender, EventArgs e)

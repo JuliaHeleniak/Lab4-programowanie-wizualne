@@ -44,7 +44,7 @@
             // 
             loadimage.Location = new Point(44, 350);
             loadimage.Name = "loadimage";
-            loadimage.Size = new Size(94, 29);
+            loadimage.Size = new Size(108, 29);
             loadimage.TabIndex = 4;
             loadimage.Text = "Load";
             loadimage.UseVisualStyleBackColor = true;
@@ -52,9 +52,10 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Location = new Point(259, 32);
+            pictureBox1.Location = new Point(256, 12);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(277, 347);
+            pictureBox1.Size = new Size(316, 426);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 8;
             pictureBox1.TabStop = false;
             pictureBox1.Click += pictureBox1_Click;
@@ -63,7 +64,7 @@
             // 
             btnRotate.Location = new Point(44, 135);
             btnRotate.Name = "btnRotate";
-            btnRotate.Size = new Size(94, 29);
+            btnRotate.Size = new Size(108, 29);
             btnRotate.TabIndex = 9;
             btnRotate.Text = "Rotate";
             btnRotate.UseVisualStyleBackColor = true;
@@ -116,7 +117,7 @@
             // 
             btnUpsideDown.Location = new Point(44, 240);
             btnUpsideDown.Name = "btnUpsideDown";
-            btnUpsideDown.Size = new Size(94, 29);
+            btnUpsideDown.Size = new Size(108, 29);
             btnUpsideDown.TabIndex = 14;
             btnUpsideDown.Text = "Upside Down";
             btnUpsideDown.UseVisualStyleBackColor = true;
@@ -126,7 +127,7 @@
             // 
             button1.Location = new Point(44, 297);
             button1.Name = "button1";
-            button1.Size = new Size(94, 29);
+            button1.Size = new Size(108, 29);
             button1.TabIndex = 9;
             button1.Text = "Only Green";
             button1.UseVisualStyleBackColor = true;
