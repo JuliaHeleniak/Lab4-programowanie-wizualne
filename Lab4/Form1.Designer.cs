@@ -30,6 +30,10 @@
         {
             loadimage = new Button();
             pictureBox1 = new PictureBox();
+            btnRotate = new Button();
+            radio90 = new RadioButton();
+            radio180 = new RadioButton();
+            radio270 = new RadioButton();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
@@ -52,21 +56,73 @@
             pictureBox1.TabStop = false;
             pictureBox1.Click += pictureBox1_Click;
             // 
+            // btnRotate
+            // 
+            btnRotate.Location = new Point(44, 135);
+            btnRotate.Name = "btnRotate";
+            btnRotate.Size = new Size(94, 29);
+            btnRotate.TabIndex = 9;
+            btnRotate.Text = "Rotate";
+            btnRotate.UseVisualStyleBackColor = true;
+            btnRotate.Click += btnRotate_Click;
+            // 
+            // radio90
+            // 
+            radio90.AutoSize = true;
+            radio90.Location = new Point(44, 32);
+            radio90.Name = "radio90";
+            radio90.Size = new Size(46, 24);
+            radio90.TabIndex = 10;
+            radio90.TabStop = true;
+            radio90.Text = "90";
+            radio90.UseVisualStyleBackColor = true;
+            // 
+            // radio180
+            // 
+            radio180.AutoSize = true;
+            radio180.Location = new Point(44, 62);
+            radio180.Name = "radio180";
+            radio180.Size = new Size(54, 24);
+            radio180.TabIndex = 11;
+            radio180.TabStop = true;
+            radio180.Text = "180";
+            radio180.UseVisualStyleBackColor = true;
+            // 
+            // radio270
+            // 
+            radio270.AutoSize = true;
+            radio270.Location = new Point(44, 92);
+            radio270.Name = "radio270";
+            radio270.Size = new Size(54, 24);
+            radio270.TabIndex = 12;
+            radio270.TabStop = true;
+            radio270.Text = "270";
+            radio270.UseVisualStyleBackColor = true;
+            // 
             // MainWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(584, 450);
+            Controls.Add(radio270);
+            Controls.Add(radio180);
+            Controls.Add(radio90);
+            Controls.Add(btnRotate);
             Controls.Add(pictureBox1);
             Controls.Add(loadimage);
             Name = "MainWindow";
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
         private Button loadimage;
         private PictureBox pictureBox1;
+        private Button btnRotate;
+        private RadioButton radio90;
+        private RadioButton radio180;
+        private RadioButton radio270;
     }
 }
