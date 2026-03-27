@@ -34,6 +34,8 @@
             radio90 = new RadioButton();
             radio180 = new RadioButton();
             radio270 = new RadioButton();
+            btnInvert = new Button();
+            btnUpsideDown = new Button();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
@@ -99,11 +101,33 @@
             radio270.Text = "270";
             radio270.UseVisualStyleBackColor = true;
             // 
+            // btnInvert
+            // 
+            btnInvert.Location = new Point(44, 186);
+            btnInvert.Name = "btnInvert";
+            btnInvert.Size = new Size(108, 29);
+            btnInvert.TabIndex = 13;
+            btnInvert.Text = "Invert Colors";
+            btnInvert.UseVisualStyleBackColor = true;
+            btnInvert.Click += btnInvert_Click;
+            // 
+            // btnUpsideDown
+            // 
+            btnUpsideDown.Location = new Point(44, 240);
+            btnUpsideDown.Name = "btnUpsideDown";
+            btnUpsideDown.Size = new Size(94, 29);
+            btnUpsideDown.TabIndex = 14;
+            btnUpsideDown.Text = "Upside Down";
+            btnUpsideDown.UseVisualStyleBackColor = true;
+            btnUpsideDown.Click += btnUpsideDown_Click;
+            // 
             // MainWindow
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(584, 450);
+            Controls.Add(btnUpsideDown);
+            Controls.Add(btnInvert);
             Controls.Add(radio270);
             Controls.Add(radio180);
             Controls.Add(radio90);
@@ -124,5 +148,7 @@
         private RadioButton radio90;
         private RadioButton radio180;
         private RadioButton radio270;
+        private Button btnInvert;
+        private Button btnUpsideDown;
     }
 }
